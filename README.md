@@ -79,13 +79,26 @@ http://localhost:8080/h2-console
 
 ## Run Using Docker File.
 
-Build:
+
+Git Bash
+ 
+```bash
+git clone <repo-url>
+```
+
+Then Build Maven:
+
+```bash
+mvn clean package or mvn clean install
+```
+
+Docker Build:
 
 ```bash
 docker build -t event-ledger-api .
 ```
 
-Run:
+Run Docker:
 
 ```bash
 docker run -p 8080:8080 event-ledger-api
